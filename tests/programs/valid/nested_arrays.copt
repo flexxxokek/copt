@@ -1,0 +1,7 @@
+fn main() -> i32 {
+    let matrix: [[i32; 2]; 2] = [[1, 2], [3, 4]];
+    let row: [i32; 2] = matrix[1];
+    let value: i32 = [10, 20][1];
+    return matrix[0][0] + matrix[0][1] + matrix[1][0] + matrix[1][1]
+        + row[0] + row[1] + value;
+}

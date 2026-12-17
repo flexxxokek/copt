@@ -1,0 +1,5 @@
+fn main() -> i32 {
+    let small: i32 = 1;
+    let large: i64 = 2;
+    return small + large;
+}

@@ -1,0 +1,4 @@
+fn main() -> i32 {
+    prints("this string never ends);
+    return 0;
+}

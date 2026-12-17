@@ -1,0 +1,17 @@
+// Нагрузочная программа для сравнения -O0 и -O1.
+fn mix(x: i32) -> i32 {
+    return x * 8 + 0;
+}
+
+fn main() -> i32 {
+    let i: i32 = 0;
+    let sum: i32 = 0;
+    while i < 200000 {
+        sum += (i * 2 + 3 * 4 - 12) + mix(i & 7);
+        i += 1;
+    }
+    prints("sum=");
+    printi(sum);
+    prints("\n");
+    return 0;
+}

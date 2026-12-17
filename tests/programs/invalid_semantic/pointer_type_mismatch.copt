@@ -1,0 +1,4 @@
+fn main() -> i32 {
+    let pointer: ptr i32 = 0;
+    return 0;
+}

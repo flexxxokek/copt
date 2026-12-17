@@ -1,0 +1,4 @@
+fn main() -> i32 {
+    prints(42);
+    return 0;
+}

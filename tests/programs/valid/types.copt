@@ -1,0 +1,38 @@
+// Все объявленные типы, указатели, массивы и функции.
+fn use_types(
+    a: i8,
+    b: u8,
+    c: i16,
+    d: u16,
+    e: i32,
+    f: u32,
+    g: i64,
+    h: u64,
+    flag: bool,
+    letter: char,
+    pointer: ptr i32,
+    nested_pointer: ptr ptr char,
+    matrix: [ [i32; 4]; 3 ],
+) -> i64 {
+    let copy: i32 = *pointer;
+    let address: ptr i32 = &copy;
+    let indexed: i32 = matrix[2][3];
+    let values: [i32; 4] = [1, 2, 3, 4];
+    let empty: [i8; 0] = [];
+    let pointer_to_array: ptr [i32; 4] = &values;
+    let total: i32 = copy + indexed + values[0] + *address;
+    return g;
+}
+
+fn no_explicit_return_type(value: i32) {
+    value;
+    return;
+}
+
+fn explicit_void() -> void {
+    return;
+}
+
+fn main() -> i32 {
+    return 0;
+}

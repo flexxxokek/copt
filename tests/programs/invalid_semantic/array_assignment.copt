@@ -1,0 +1,6 @@
+fn main() -> i32 {
+    let first: [i32; 2] = [1, 2];
+    let second: [i32; 2] = [3, 4];
+    first = second;
+    return 0;
+}

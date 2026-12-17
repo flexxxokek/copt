@@ -1,0 +1,29 @@
+// Все группы операторов и проверка приоритетов.
+fn main() -> i32 {
+    let decimal: i32 = 1_000 + 0x1F - 0b1010;
+    let arithmetic: i32 = 2 + 3 * 4 - 10 / 2 % 3;
+    let bitwise: i32 = (1 << 4) | (32 >> 2) ^ 0xF & 0x3;
+    let inverted: i32 = ~bitwise;
+    let comparison: bool = (arithmetic == bitwise) || (arithmetic != 0) && !(bitwise < 0);
+    let ordering: bool = arithmetic <= bitwise && bitwise >= 0 && arithmetic > -1;
+    let negative: i32 = -arithmetic + +bitwise;
+
+    arithmetic += 1;
+    arithmetic -= 2;
+    arithmetic *= 3;
+    arithmetic /= 4;
+    arithmetic %= 5;
+    bitwise &= 0xFF;
+    bitwise |= 0x10;
+    bitwise ^= 0x3;
+    bitwise <<= 1;
+    bitwise >>= 2;
+    arithmetic = bitwise = 7;
+
+    let letter: char = 'A';
+    let newline: char = '\n';
+    let escaped: char = '\x41';
+    let text: string = "quotes: \" and backslash: \\";
+
+    return arithmetic + bitwise + negative + decimal + inverted;
+}

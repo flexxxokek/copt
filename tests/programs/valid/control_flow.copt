@@ -1,0 +1,35 @@
+// Ветвления if/elif/else, else if, цикл while, break/continue и вложенный блок.
+fn classify(value: i32) -> i32 {
+    if value < 0 {
+        return -1;
+    } elif value == 0 {
+        return 0;
+    } else {
+        return 1;
+    }
+}
+
+fn main() -> i32 {
+    let i: i32 = 0;
+    let total: i32 = 0;
+
+    while i < 10 {
+        i += 1;
+        if i % 2 == 0 {
+            continue;
+        } elif i > 7 {
+            break;
+        } else if i == 3 {
+            total += i;
+        } else {
+            total += classify(i);
+        }
+
+        {
+            let scoped: i32 = 1;
+            total += scoped;
+        }
+    }
+
+    return total;
+}

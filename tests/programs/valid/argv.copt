@@ -1,0 +1,23 @@
+// Пример из задания Lab02, переписанный в синтаксисе с типами через ':'.
+fn main(argc: i32, argv: ptr ptr char) -> i32 {
+    let i: i32 = 0;
+    while i < argc {
+        prints("[");
+        printi(i);
+        prints("] ");
+        if i == 0 {
+            prints("Program name: ");
+            prints(argv[i]);
+            prints("\n");
+        } elif argv[i][0] == '-' {
+            prints("Option: ");
+            prints(argv[i]);
+            prints("\n");
+        } else {
+            prints(argv[i]);
+            prints("\n");
+        }
+        i += 1;
+    }
+    return 0;
+}
